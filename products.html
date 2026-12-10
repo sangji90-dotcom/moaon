@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>상품 | MOAON · 바람상점</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo"><img src="images/logo.png" alt="MOAON 로고"><span>바람상점</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html" >홈</a></li>
+          <li><a href="products.html" class="active">상품</a></li>
+          <li><a href="contact.html" >문의</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="page-title">
+      <div class="container">
+        <span class="eyebrow">PRODUCT</span>
+        <h1>상품 목록</h1>
+      </div>
+    </div>
+
+    <section>
+      <div class="container">
+        <div class="filters">
+          <button class="filter active" data-cat="all">전체</button>
+          <button class="filter" data-cat="tableware">식기</button>
+          <button class="filter" data-cat="organizer">정리용품</button>
+        </div>
+
+        <div class="products">
+          <article class="product" data-cat="tableware">
+            <div class="thumb"><img src="images/mug.png" alt="매트 세라믹 머그"></div>
+            <div class="info">
+              <span class="tag">TABLEWARE</span>
+              <h3>매트 세라믹 머그</h3>
+              <div class="price">9,000원</div>
+              <p class="spec"><b>크기</b> 8.2cm × 9.5cm (1인 책상 최적화 비율)</p>
+              <p class="spec"><b>소재</b> 무광 세라믹</p>
+              <p class="spec">부드러운 그립감의 올리브 그린 핸들과 은은한 크림 옐로우 무광 마감으로 책상 위 안정적인 휴식을 더합니다.</p>
+              <a class="btn" href="contact.html?product=mug">이 상품 문의하기</a>
+            </div>
+          </article>
+
+          <article class="product" data-cat="organizer">
+            <div class="thumb"><img src="images/pouch.png" alt="데일리 데스크 파우치"></div>
+            <div class="info">
+              <span class="tag">ORGANIZER</span>
+              <h3>데일리 데스크 파우치</h3>
+              <div class="price">12,000원</div>
+              <p class="spec"><b>크기</b> 20cm × 12cm × 4cm (슬림한 자립형)</p>
+              <p class="spec"><b>소재</b> 고밀도 폴리에스터</p>
+              <p class="spec">충전기, 이어폰, 필기구를 한 번에 수납하는 자립형 파우치로 좁은 책상 공간을 넓고 깔끔하게 정돈합니다.</p>
+              <a class="btn" href="contact.html?product=pouch">이 상품 문의하기</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <div>
+        <strong>MOAON · 바람상점</strong><br>
+        바람 12조 | 팀장 고상진 · 팀원 김민서, 김정선, 정예솔<br>
+        문의: baram12@school.example
+      </div>
+      <div class="demo">※ 코딩 수업용 데모 사이트입니다. 실제 판매는 이루어지지 않습니다.</div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
